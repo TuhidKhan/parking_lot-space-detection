@@ -106,3 +106,7 @@ streamlit run app.py
 * **GitHub**: [https://github.com/TuhidKhan](https://github.com/TuhidKhan)
 * **LinkedIn**: [https://www.linkedin.com/in/tuhid-khan/](https://www.linkedin.com/in/tuhid-khan/)
 
+
+## Portfolio demo
+
+Run `streamlit run studio.py` at the repository root with the included requirements. The demo loads the original weights and accepts an image or camera capture. Use non-sensitive images up to 8 MB. Review outputs manually. The original entry point remains available.
